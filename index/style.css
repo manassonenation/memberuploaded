@@ -1,0 +1,7 @@
+body{
+    background:
+        linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.90)),
+        url('002.png') center center no-repeat;
+    background-size:55%;
+    min-height:100vh;
+}
